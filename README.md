@@ -137,4 +137,5 @@ Central repository for open-source Unity packages, tutorials, and other resource
 * [Awesome Robotics Libraries](https://github.com/jslee02/awesome-robotics-libraries)
 * [Awesome ROS2](https://github.com/fkromer/awesome-ros2)
 * [Awesome Gazebo](https://github.com/fkromer/awesome-gazebo)
+* [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai)
 * [Awesome Reinforcement Learning](https://github.com/aikorea/awesome-rl/)
